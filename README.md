@@ -36,6 +36,16 @@ A modern React-based project utilizing the latest frontend technologies and tool
    # or
    yarn start
    ```
+3. ex -
+    <img width="1012" height="407" alt="Screenshot 2026-12-22 022231" src="https://github.com/user-attachments/assets/d221bedc-eb14-4f1f-a053-4c055111b099" />
+C:\Users\Dell\OneDrive\Desktop\rural_school_attendance_system (1)\rural_school_attendance_system>npm start
+    > rural-school-attendance-system@0.1.0 start
+    > vite
+    VITE v5.0.0 ready in 1202 ms
+
+ → Local : http://localhost:4028/
+
+→ Network: http://10.125.124.121:4028/
 
 ## 📁 Project Structure
 
